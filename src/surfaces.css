@@ -1,0 +1,23 @@
+/* Final surface treatment: 16px corners and depth through translucency, not outlines. */
+.preview-stage{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.30)!important;backdrop-filter:blur(10px) saturate(125%);-webkit-backdrop-filter:blur(10px) saturate(125%)}
+.empty-canvas{border:0!important;border-radius:16px!important;background:rgba(255,255,255,.055)!important}
+.import-tile{border:0!important;border-radius:16px!important;background:rgba(255,255,255,.075)!important}
+.import-tile:hover{background:rgba(255,255,255,.13)!important}
+.remote-row input{border:0!important;border-radius:16px 0 0 16px!important;background:rgba(5,8,13,.34)!important}
+.remote-row button{border:0!important;border-radius:0 16px 16px 0!important;background:rgba(255,255,255,.18)!important}
+.secondary-btn{border:0!important;border-radius:16px!important;background:rgba(255,255,255,.12)!important}
+.source-file{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.28)!important}
+.settings-panel select,.settings-panel input[type=number]{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.38)!important}
+.mode-option{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.20)!important;margin:2px 0}
+.mode-option.selected{border:0!important;border-radius:16px!important;background:rgba(255,255,255,.15)!important}
+.fill-options{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.25)!important;overflow:hidden}
+.fill-option{border:0!important;border-radius:0!important;background:transparent!important}
+.fill-option.chosen{background:rgba(255,255,255,.17)!important}
+.color-picker{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.3)!important}
+.generate-btn{border:0!important;border-radius:16px!important}
+.apply-btn{border:0!important;border-radius:16px!important;background:rgba(255,255,255,.13)!important}
+.history-item{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.20)!important;margin:3px 0}
+.history-item:hover{background:rgba(255,255,255,.10)!important}
+.message{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.3)!important}
+.preview-screen{border-radius:3px}
+.app-footer{border-top:0;background:rgba(5,8,13,.22)!important}

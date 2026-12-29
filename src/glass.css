@@ -1,0 +1,15 @@
+/* Native Windows Acrylic supplies the live desktop/app content behind this window. */
+html, body, #root { min-height: 100%; background: transparent !important; }
+body { background-image: none !important; }
+.app-shell { position: relative; isolation: isolate; background: transparent !important; }
+.topbar { background: rgba(13, 17, 26, .30) !important; border-bottom-color: rgba(255,255,255,.16); backdrop-filter: blur(22px) saturate(155%); -webkit-backdrop-filter: blur(22px) saturate(155%); }
+.sidebar { background: rgba(10, 14, 22, .20) !important; backdrop-filter: blur(18px) saturate(145%); -webkit-backdrop-filter: blur(18px) saturate(145%); }
+.settings-panel { background: rgba(12, 16, 25, .27) !important; backdrop-filter: blur(22px) saturate(155%); -webkit-backdrop-filter: blur(22px) saturate(155%); }
+.preview-card { background: linear-gradient(145deg, rgba(43,53,70,.34), rgba(13,18,28,.28)) !important; border-color: rgba(255,255,255,.20); backdrop-filter: blur(18px) saturate(145%); -webkit-backdrop-filter: blur(18px) saturate(145%); }
+.preview-stage { background: rgba(7, 11, 18, .18) !important; }
+.history-section { background: rgba(10, 14, 22, .24) !important; backdrop-filter: blur(18px) saturate(145%); -webkit-backdrop-filter: blur(18px) saturate(145%); }
+.remote-import, .bottom-info > div, .source-file, .mode-option, .fill-option, .history-item { background-color: rgba(255,255,255,.045); border-color: rgba(255,255,255,.14); backdrop-filter: blur(12px) saturate(140%); -webkit-backdrop-filter: blur(12px) saturate(140%); }
+.settings-panel select, .settings-panel input[type=number], .remote-row input { background: rgba(12,17,27,.42); border-color: rgba(255,255,255,.18); }
+.app-shell::after { content: ""; position: fixed; inset: 0; z-index: 20; pointer-events: none; opacity: .055; mix-blend-mode: soft-light; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E"); }
+/* Keep image canvas opaque: only the application chrome is translucent. */
+.preview-screen { isolation: isolate; }
