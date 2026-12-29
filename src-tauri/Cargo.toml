@@ -1,6 +1,6 @@
 [package]
 name = "wallpaper-studio"
-version = "0.2.0"
+version = "0.3.2"
 description = "Modern wallpaper adaptation studio for Windows"
 authors = ["Wallpaper Studio"]
 edition = "2024"
@@ -18,7 +18,10 @@ tauri-plugin-opener = "2"
 tauri-plugin-dialog = "2"
 serde = { version = "1", features = ["derive"] }
 serde_json = "1"
+base64 = "0.22"
 image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp", "avif", "rayon"] }
+resvg = "0.45"
+tiny-skia = "0.11"
 regex = "1"
 reqwest = { version = "0.12", default-features = false, features = ["blocking", "rustls-tls"] }
 windows-sys = { version = "0.61", features = ["Win32_UI_WindowsAndMessaging"] }
@@ -30,3 +33,4 @@ lto = true
 opt-level = 3
 panic = "abort"
 strip = true
+
