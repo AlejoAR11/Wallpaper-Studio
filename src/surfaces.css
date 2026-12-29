@@ -21,3 +21,49 @@
 .message{border:0!important;border-radius:16px!important;background:rgba(5,8,13,.3)!important}
 .preview-screen{border-radius:3px}
 .app-footer{border-top:0;background:rgba(5,8,13,.22)!important}
+
+/* 0.2.0 polish: clear separation, softer preview edges and readable controls. */
+.workspace{column-gap:0}
+.sidebar,.editor,.settings-panel{min-width:0}
+.sidebar{padding-right:19px}
+.editor{padding-left:clamp(26px,3.8vw,66px);padding-right:clamp(26px,3.8vw,66px)}
+.settings-panel{padding-left:24px;padding-right:24px}
+.nav-item{border-radius:14px;margin:2px 0;padding:11px 10px}
+.import-tile{margin-top:5px;padding:20px 10px}
+.source-file{margin-top:5px;gap:9px;padding:9px}
+.remote-row{gap:9px}
+.remote-row input,.remote-row button{border-radius:14px!important}
+.preview-stage{padding:clamp(18px,2.3vw,32px);border-radius:20px!important}
+.preview-screen{border-radius:16px!important;overflow:hidden;isolation:isolate}
+.preview-screen .preview-image,.preview-screen .preview-blur{border-radius:16px!important}
+.preview-screen .preview-blur{clip-path:inset(0 round 16px)}
+.empty-canvas{border-radius:16px!important}
+.bottom-info{gap:12px;border:0;margin-top:22px}
+.bottom-info>div{padding:14px 12px;border-radius:14px!important;background:rgba(255,255,255,.055)!important}
+.bottom-info>div+div{padding-left:12px;border-left:0!important}
+.control-section{padding:19px 0}
+.mode-list{gap:8px}
+.mode-option{margin:0;padding:12px 11px;border-radius:15px!important;gap:12px}
+.mode-icon{width:26px;height:26px;border-radius:0;background:transparent!important;border:0!important;color:rgba(255,255,255,.82)}
+.fill-options{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;overflow:visible;background:transparent!important}
+.fill-option,.fill-option.chosen{border-radius:13px!important;padding:10px 4px;background:rgba(255,255,255,.055)!important}
+.fill-option.chosen{background:rgba(255,255,255,.16)!important}
+.color-picker{margin-top:10px;padding:9px 11px}
+.settings-panel select,.settings-panel input[type=number]{padding:11px 12px}
+.generate-btn,.apply-btn{border-radius:15px!important;padding:13px}
+.apply-btn{margin-top:10px}
+.history-grid{gap:10px;border:0}
+.history-item{margin:0;padding:10px;border-radius:14px!important}
+.history-thumb{border-radius:8px}
+/* Small labels and helper copy were previously too small on desktop. */
+.section-label,.eyebrow{font-size:10px}
+.nav-item{font-size:12px}
+.import-tile strong,.editor-heading p,.secondary-btn,.remote-heading,.remote-row input,.remote-row button{font-size:11px}
+.import-tile span,.source-file span,.side-bottom small,.status-indicator{font-size:10px}
+.remote-import small,.preview-top,.preview-footer,.field-label,.bottom-info span,.bottom-info strong{font-size:10px}
+.control-title{font-size:12px}
+.mode-option strong{font-size:11px}
+.mode-option span,.fill-option,.enhance-help,.range-labels,.panel-bottom p,.history-item span,.history-item strong{font-size:10px}
+.settings-panel select,.settings-panel input[type=number]{font-size:11px}
+.app-footer,.creator-credit{font-size:10px}
+@media(max-width:1150px){.editor{padding-left:24px;padding-right:24px}.settings-panel{padding-left:18px;padding-right:18px}}
